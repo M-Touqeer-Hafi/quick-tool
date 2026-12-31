@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090b10" />
+    <meta name="description" content="QuickTools is a private, fast, all-in-one workspace for everyday text, developer, design, calculator, and generator tools." />
+    <meta property="og:title" content="QuickTools — Everything You Need. One Smart Workspace." />
+    <meta property="og:description" content="A premium collection of useful tools that work locally and offline." />
+    <meta property="og:type" content="website" />
+    <title>QuickTools — Everything You Need. One Smart Workspace.</title>
+    <link rel="icon" href="./icons/icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="landing-nav" id="landing-nav">
+        <a class="brand" href="#" aria-label="QuickTools home">
+          <span class="brand-mark">Q</span>
+          <span>QuickTools</span>
+        </a>
+        <nav class="landing-links" aria-label="Primary navigation">
+          <a href="#tools">Tools</a>
+          <a href="#features">Features</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-button theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">◐</button>
+          <button class="button button-primary install-button" type="button">Install App</button>
+        </div>
+        <button class="icon-button mobile-menu-button" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </header>
+
+      <main id="landing-page">
+        <section class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span></span> Your private daily utility desk</div>
+            <h1>Everything You Need.<br /><span>One Smart Workspace.</span></h1>
+            <p>A beautifully simple suite of essential tools for everyday work. Fast, private, and ready wherever you are.</p>
+            <div class="hero-actions">
+              <button class="button button-primary explore-button" type="button">Explore Tools <span>→</span></button>
+              <button class="button button-secondary install-button" type="button">Install App</button>
+            </div>
+            <div class="trust-row">
+              <span><i>✓</i> 100% local</span>
+              <span><i>✓</i> No sign-up</span>
+              <span><i>✓</i> Works offline</span>
+            </div>
+          </div>
+          <div class="hero-visual" aria-label="QuickTools application preview">
+            <div class="preview-window">
+              <div class="preview-top">
+                <div class="preview-brand"><span class="brand-mark small">Q</span> QuickTools</div>
+                <div class="preview-search">⌕ &nbsp; Search tools...</div>
+                <div class="preview-avatar">A</div>
+              </div>
+              <div class="preview-body">
+                <aside class="preview-sidebar">
+                  <div class="preview-nav active"><span>⌂</span> Overview</div>
+                  <div class="preview-nav"><span>▦</span> All tools</div>
+                  <div class="preview-nav"><span>♡</span> Favorites</div>
+                  <div class="preview-nav"><span>◷</span> Recent</div>
+                </aside>
+                <div class="preview-content">
+                  <div class="preview-greeting"><span>Good morning</span><strong>Welcome back</strong></div>
+                  <div class="preview-stats">
+                    <div><span class="stat-icon violet">▥</span><strong>14</strong><small>Tools</small></div>
+                    <div><span class="stat-icon blue">♡</span><strong>6</strong><small>Favorites</small></div>
+                    <div><span class="stat-icon green">✓</span><strong>Ready</strong><small>Offline</small></div>
+                  </div>
+                  <div class="preview-heading"><strong>Frequently used</strong><span>View all →</span></div>
+                  <div class="preview-cards">
+                    <div class="preview-card"><span class="tool-icon purple">▦</span><strong>QR Code</strong><small>Generate & scan</small></div>
+                    <div class="preview-card"><span class="tool-icon blue">Aa</span><strong>Text Counter</strong><small>Analyze text</small></div>
+                    <div class="preview-card"><span class="tool-icon green">{ }</span><strong>JSON Tools</strong><small>Format & validate</small></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section featured-section" id="tools">
+          <div class="section-heading">
+            <div><span class="section-kicker">POPULAR UTILITIES</span><h2>Most used tools</h2></div>
+            <button class="text-button explore-button" type="button">View all tools <span>→</span></button>
+          </div>
+          <div class="landing-tool-grid" id="landing-tools"></div>
+        </section>
+
+        <section class="section categories-section">
+          <div class="section-heading centered">
+            <span class="section-kicker">BROWSE BY CATEGORY</span>
+            <h2>Pick the right utility</h2>
+            <p>Purpose-built tools, thoughtfully organized for a faster workflow.</p>
+          </div>
+          <div class="category-grid">
+            <button type="button" class="category-card" data-category="Text Tools"><span class="category-icon purple">Aa</span><strong>Text Tools</strong><small>Word, case & cleanup</small><b>4 tools</b></button>
+            <button type="button" class="category-card" data-category="Developer Tools"><span class="category-icon blue">&lt;/&gt;</span><strong>Developer Tools</strong><small>Format & encoding</small><b>4 tools</b></button>
+            <button type="button" class="category-card" data-category="Design Tools"><span class="category-icon pink">◉</span><strong>Design Tools</strong><small>Colors & contrast</small><b>1 tool</b></button>
+            <button type="button" class="category-card" data-category="Calculators"><span class="category-icon green">÷</span><strong>Calculators</strong><small>Units & percentages</small><b>2 tools</b></button>
+            <button type="button" class="category-card" data-category="Generators"><span class="category-icon orange">✦</span><strong>Generators</strong><small>Passwords & UUIDs</small><b>3 tools</b></button>
+          </div>
+        </section>
+
+        <section class="section features-section" id="features">
+          <div class="section-heading centered">
+            <span class="section-kicker">WHY QUICKTOOLS</span>
+            <h2>Built for focus and speed</h2>
+          </div>
+          <div class="feature-grid">
+            <article><span class="feature-icon">⚡</span><h3>Instantly useful</h3><p>No loading, accounts, or setup. Open a tool and get work done.</p></article>
+            <article><span class="feature-icon">◉</span><h3>Private by design</h3><p>Your inputs stay in your browser and are never sent to a server.</p></article>
+            <article><span class="feature-icon">⌁</span><h3>Works offline</h3><p>Install QuickTools and keep your essential utilities close at hand.</p></article>
+          </div>
+        </section>
+
+        <section class="section steps-section">
+          <div class="steps-copy">
+            <span class="section-kicker">HOW IT WORKS</span>
+            <h2>One workspace.<br />Three simple steps.</h2>
+            <ol class="steps-list">
+              <li><span>1</span><div><strong>Find your tool</strong><p>Search or browse by category.</p></div></li>
+              <li><span>2</span><div><strong>Do the work</strong><p>Everything happens instantly in your browser.</p></div></li>
+              <li><span>3</span><div><strong>Save your favorites</strong><p>Keep frequently used tools within reach.</p></div></li>
+            </ol>
+          </div>
+          <div class="offline-panel">
+            <div class="offline-orb">Q</div>
+            <span class="offline-status"><i></i> Offline ready</span>
+            <h3>Your tools go where you go</h3>
+            <p>Install the app once and use it without a connection.</p>
+          </div>
+        </section>
+
+        <section class="section faq-section" id="faq">
+          <div class="section-heading centered">
+            <span class="section-kicker">FAQ</span>
+            <h2>Frequently asked questions</h2>
+          </div>
+          <div class="faq-list">
+            <details><summary>Is QuickTools free to use?<span>+</span></summary><p>Yes. All included tools are free to use locally in your browser.</p></details>
+            <details><summary>Does QuickTools store my data?<span>+</span></summary><p>Tool inputs are processed locally. Only themes, favorites, and recent tool names are saved on your device.</p></details>
+            <details><summary>Can I use it without internet?<span>+</span></summary><p>Yes, after the app shell has been opened once and cached by your browser.</p></details>
+            <details><summary>How do I install QuickTools?<span>+</span></summary><p>Use the Install App button. If your browser does not support the prompt, use the browser menu and choose Install or Add to Home Screen.</p></details>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <div class="brand"><span class="brand-mark">Q</span><span>QuickTools</span></div>
+          <p>Essential tools. Zero friction.</p>
+          <div class="footer-links"><a href="#tools">Tools</a><a href="#features">Features</a><a href="#faq">FAQ</a></div>
+        </footer>
+      </main>
+
+      <div id="workspace" class="workspace" hidden>
+        <aside class="sidebar" id="sidebar">
+          <button class="brand app-brand" type="button" data-view="overview"><span class="brand-mark">Q</span><span>QuickTools</span></button>
+          <nav class="sidebar-nav" aria-label="Workspace navigation">
+            <button type="button" class="side-link active" data-view="overview"><span>⌂</span> Overview</button>
+            <button type="button" class="side-link" data-view="all"><span>▦</span> All tools</button>
+            <button type="button" class="side-link" data-view="favorites"><span>♡</span> Favorites</button>
+            <button type="button" class="side-link" data-view="recent"><span>◷</span> Recent</button>
+          </nav>
+          <div class="sidebar-label">CATEGORIES</div>
+          <nav class="sidebar-nav category-nav" aria-label="Tool categories">
+            <button type="button" class="side-link" data-category="Text Tools"><span class="nav-dot purple">Aa</span> Text</button>
+            <button type="button" class="side-link" data-category="Developer Tools"><span class="nav-dot blue">&lt;&gt;</span> Developer</button>
+            <button type="button" class="side-link" data-category="Design Tools"><span class="nav-dot pink">◉</span> Design</button>
+            <button type="button" class="side-link" data-category="Calculators"><span class="nav-dot green">÷</span> Calculators</button>
+            <button type="button" class="side-link" data-category="Generators"><span class="nav-dot orange">✦</span> Generators</button>
+          </nav>
+          <div class="sidebar-bottom">
+            <button type="button" class="side-link" data-view="settings"><span>⚙</span> Settings</button>
+            <button type="button" class="install-button side-install"><span>↓</span> Install app</button>
+          </div>
+        </aside>
+
+        <section class="app-main">
+          <header class="app-header">
+            <button class="icon-button sidebar-toggle" type="button" aria-label="Toggle sidebar">☰</button>
+            <div class="app-search"><span>⌕</span><input id="global-search" type="search" placeholder="Search tools..." autocomplete="off" /><kbd>⌘ K</kbd></div>
+            <div class="header-actions">
+              <span class="online-status" id="online-status"><i></i><b>Online</b></span>
+              <button class="icon-button theme-toggle" type="button" aria-label="Switch theme">◐</button>
+              <div class="user-avatar">Q</div>
+            </div>
+          </header>
+          <div class="app-content" id="app-content"></div>
+        </section>
+      </div>
+
+      <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+        <button type="button" class="active" data-view="overview"><span>⌂</span>Overview</button>
+        <button type="button" data-view="all"><span>▦</span>Tools</button>
+        <button type="button" data-view="favorites"><span>♡</span>Favorites</button>
+        <button type="button" data-view="recent"><span>◷</span>Recent</button>
+      </nav>
+
+      <div class="toast-region" id="toast-region" aria-live="polite"></div>
+      <dialog id="install-dialog">
+        <form method="dialog">
+          <button class="dialog-close" value="cancel" aria-label="Close">×</button>
+          <span class="dialog-icon">↓</span>
+          <h3>Install QuickTools</h3>
+          <p id="install-message">Use your browser menu and choose “Install app” or “Add to Home Screen.”</p>
+          <button class="button button-primary" value="cancel">Got it</button>
+        </form>
+      </dialog>
+    </div>
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>

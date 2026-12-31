@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickTools | Offline</title>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #090b10; color: #f7f8fb; font-family: system-ui, sans-serif; }
+      main { max-width: 420px; text-align: center; padding: 32px; }
+      .mark { width: 64px; height: 64px; display: grid; place-items: center; margin: 0 auto 20px; border-radius: 18px; background: #6965ff; font-weight: 800; font-size: 28px; }
+      p { color: #aab0bf; line-height: 1.6; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="mark">Q</div>
+      <h1>You are offline</h1>
+      <p>QuickTools could not reach the network, but your workspace remains available. Reconnect to check for updates.</p>
+      <button onclick="location.reload()">Try again</button>
+    </main>
+  </body>
+</html>
